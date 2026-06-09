@@ -30,7 +30,6 @@
 │   └── cora.pkl
 ├── gcn.py
 ├── result.json
-├── result.zip
 ├── Dockerfile
 └── README.md
 ```
@@ -40,7 +39,7 @@
 - `gcn.py`：训练、验证、预测和生成提交文件的主程序。
 - `data/cora.pkl`：比赛提供的 Cora 数据集文件。
 - `result.json`：测试集预测结果。
-- `result.zip`：提交到平台的压缩包，包含 `gcn.py` 和 `result.json`。
+- `result.zip`：本地生成的提交压缩包，不纳入 Git 仓库。
 
 ## 运行方式
 
