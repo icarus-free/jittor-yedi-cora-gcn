@@ -1,0 +1,13 @@
+{
+  "data_root": "data",
+  "data_file": "cora.pkl",
+  "output_path": "outputs/result.json",
+  "log_dir": "outputs",
+  "epochs": 500,
+  "hidden_dim": 64,
+  "dropout": 0.55,
+  "lr": 0.01,
+  "weight_decay": 0.0005,
+  "seed": 42,
+  "use_cuda": 0
+}

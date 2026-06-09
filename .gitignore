@@ -2,4 +2,14 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .jittor_cache/
+outputs/
+*.log
+*.pkl
+*.pt
+*.ckpt
+*.npz
+*.npy
+.pytest_cache/
+.DS_Store
+result.json
 result.zip
